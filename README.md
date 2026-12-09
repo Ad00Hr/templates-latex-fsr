@@ -10,9 +10,9 @@ Ils viennent des rapports que j'ai rendus pendant mon Master IGOV. Je les ai vid
 
 | Template | Contenu | Ouvrir dans Overleaf | Aperçu PDF |
 |---|---|---|---|
-| **Compte rendu de TP** | Page de garde FSR, table des matières, exercices, manipulations, captures, questions/réponses | [![Ouvrir dans Overleaf](https://img.shields.io/badge/Ouvrir%20dans-Overleaf-47A141?logo=overleaf&logoColor=white)](https://www.overleaf.com/docs?snip_uri=https://raw.githubusercontent.com/TON-PSEUDO/templates-latex-fsr/main/zips/rapport-tp.zip) | [rapport-tp.pdf](apercus/rapport-tp.pdf) |
-| **Rapport de projet** | Page de garde FSR, glossaire, contexte et problématique, état de l'art, conception, réalisation, bilan, bibliographie | [![Ouvrir dans Overleaf](https://img.shields.io/badge/Ouvrir%20dans-Overleaf-47A141?logo=overleaf&logoColor=white)](https://www.overleaf.com/docs?snip_uri=https://raw.githubusercontent.com/TON-PSEUDO/templates-latex-fsr/main/zips/rapport-projet.zip) | [rapport-projet.pdf](apercus/rapport-projet.pdf) |
-| **Présentation (Beamer)** | Page de titre avec logo FSR, plan, diapositives de transition, blocs, figures, code, conclusion | [![Ouvrir dans Overleaf](https://img.shields.io/badge/Ouvrir%20dans-Overleaf-47A141?logo=overleaf&logoColor=white)](https://www.overleaf.com/docs?snip_uri=https://raw.githubusercontent.com/TON-PSEUDO/templates-latex-fsr/main/zips/presentation.zip) | [presentation.pdf](apercus/presentation.pdf) |
+| **Compte rendu de TP** | Page de garde FSR, table des matières, exercices, manipulations, captures, questions/réponses | [![Ouvrir dans Overleaf](https://img.shields.io/badge/Ouvrir%20dans-Overleaf-47A141?logo=overleaf&logoColor=white)](https://www.overleaf.com/docs?snip_uri=https://raw.githubusercontent.com/Ad00Hr/templates-latex-fsr/main/zips/rapport-tp.zip) | [rapport-tp.pdf](apercus/rapport-tp.pdf) |
+| **Rapport de projet** | Page de garde FSR, glossaire, contexte et problématique, état de l'art, conception, réalisation, bilan, bibliographie | [![Ouvrir dans Overleaf](https://img.shields.io/badge/Ouvrir%20dans-Overleaf-47A141?logo=overleaf&logoColor=white)](https://www.overleaf.com/docs?snip_uri=https://raw.githubusercontent.com/Ad00Hr/templates-latex-fsr/main/zips/rapport-projet.zip) | [rapport-projet.pdf](apercus/rapport-projet.pdf) |
+| **Présentation (Beamer)** | Page de titre avec logo FSR, plan, diapositives de transition, blocs, figures, code, conclusion | [![Ouvrir dans Overleaf](https://img.shields.io/badge/Ouvrir%20dans-Overleaf-47A141?logo=overleaf&logoColor=white)](https://www.overleaf.com/docs?snip_uri=https://raw.githubusercontent.com/Ad00Hr/templates-latex-fsr/main/zips/presentation.zip) | [presentation.pdf](apercus/presentation.pdf) |
 
 ### Compte rendu de TP
 ![Compte rendu de TP](apercus/rapport-tp.png)
@@ -29,6 +29,8 @@ Ils viennent des rapports que j'ai rendus pendant mon Master IGOV. Je les ai vid
    Autre méthode : téléchargez le `.zip` dans le dossier [`zips/`](zips), puis dans Overleaf : **New Project › Upload Project**.
 2. **Remplir vos informations** en haut de `main.tex` :
    ```latex
+   \master{Master M2 Informatique, Gouvernance et Transformation Digitale}
+   \UE{Code du module}
    \titre{Compte Rendu de TP 1}
    \sujet{Nom du module}
    \enseignant{Pr. Prénom \textsc{NOM}}
@@ -39,13 +41,13 @@ Ils viennent des rapports que j'ai rendus pendant mon Master IGOV. Je les ai vid
 
 ## Vous n'êtes pas en Master IGOV ?
 
-L'intitulé du master est écrit dans `rapportFSR.cls` (ligne de la page de garde) :
+Modifiez simplement la commande `\master{...}` en haut de `main.tex` :
 
 ```latex
-{\Large Master M2 Informatique, Gouvernance et Transformation Digitale\par}
+\master{Nom de votre master ou filière}
 ```
 
-Remplacez-le par le nom de votre master. C'est la seule modification nécessaire.
+C'est la seule modification nécessaire (aucune retouche de `rapportFSR.cls` requise).
 
 ## Structure du dépôt
 
