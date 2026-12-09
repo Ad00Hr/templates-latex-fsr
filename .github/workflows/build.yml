@@ -1,0 +1,23 @@
+name: Build LaTeX Templates
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        template: [rapport-tp, rapport-projet, presentation]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Compile ${{ matrix.template }}
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: main.tex
+          working_directory: ${{ matrix.template }}
+          args: -pdf -interaction=nonstopmode -halt-on-error

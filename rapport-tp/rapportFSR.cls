@@ -3,34 +3,36 @@
 \RequirePackage[french]{babel}
 \RequirePackage[utf8]{inputenc}
 \RequirePackage[T1]{fontenc}
+\RequirePackage{microtype}
 \RequirePackage{mathtools}
 \RequirePackage{siunitx}
 \RequirePackage{float}
 \RequirePackage{graphicx}
 \RequirePackage[justification=centering]{caption}
 \RequirePackage{subcaption}
-\RequirePackage{wallpaper}
-\RequirePackage{nomencl}
 \RequirePackage{fancyhdr}
 \RequirePackage{url}
 \RequirePackage[hidelinks]{hyperref}
 \RequirePackage[left=2.5cm,right=2.5cm,top=2cm,bottom=3.5cm]{geometry}
 
-% Variables correctes
+% Variables du document
+\newcommand{\MasterName}{Master M2 Informatique, Gouvernance et Transformation Digitale}
 \newcommand{\UEname}{}
 \newcommand{\SujetName}{}
 \newcommand{\TitreName}{}
 \newcommand{\EnsName}{}
 \newcommand{\ElvName}{}
+\newcommand{\AnneeName}{}
 
+\newcommand{\master}[1]{\renewcommand{\MasterName}{#1}}
 \newcommand{\UE}[1]{\renewcommand{\UEname}{#1}}
 \newcommand{\sujet}[1]{\renewcommand{\SujetName}{#1}}
 \newcommand{\titre}[1]{\renewcommand{\TitreName}{#1}}
 \newcommand{\enseignant}[1]{\renewcommand{\EnsName}{#1}}
 \newcommand{\eleves}[1]{\renewcommand{\ElvName}{#1}}
+\newcommand{\annee}[1]{\renewcommand{\AnneeName}{#1}}
 
 \newcommand{\fairemarges}{
-\makenomenclature
 \pagestyle{fancy}
 \fancyheadoffset{1cm}
 \setlength{\headheight}{2cm}
@@ -49,11 +51,9 @@
 {\scshape\LARGE Faculté des Sciences de Rabat\par}
 \vspace{1.5cm}
 
-{\Large Master M2 Informatique, Gouvernance et Transformation Digitale\par}
-{\Large  \SujetName\par}
+{\Large \MasterName\par}
+{\Large \SujetName\par}
 \vspace{1cm}
-
-
 
 \rule{\linewidth}{0.2mm}\\[0.5cm]
 {\huge\bfseries \TitreName}\\[0.5cm]
@@ -67,7 +67,7 @@
 \ElvName
 \end{flushleft}
 \end{minipage}
-\hfill                                        % FIX IMPORTANT
+\hfill
 \begin{minipage}{0.4\textwidth}
 \begin{flushright} \large
 \textbf{Enseignant}\\
@@ -76,7 +76,7 @@
 \end{minipage}
 
 \vfill
-{\large \today\par}
+{\large \ifx\AnneeName\empty\today\else\AnneeName\fi\par}
 \end{titlepage}
 }
 
